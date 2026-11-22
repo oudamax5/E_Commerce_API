@@ -1,0 +1,13 @@
+﻿
+
+namespace E_Commerce.Application.Common;
+
+public enum ProductSortingOption
+{
+    None = 0,
+    NameAsc = 1,
+    NameDesc = 2,
+    PriceAsc = 3,
+    PriceDesc = 4,
+    
+}
