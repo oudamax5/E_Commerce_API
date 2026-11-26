@@ -1,0 +1,16 @@
+﻿
+
+using AutoMapper;
+using E_Commerce.Application.Dtos.Baskets;
+using E_Commerce.Domain.Entities.Baskets;
+
+namespace E_Commerce.Application.Profiles;
+
+public class BasketProfile : Profile
+{
+    public BasketProfile()
+    {
+        CreateMap<CustomerBasket,BasketDto>().ReverseMap();
+        CreateMap<BasketItems,BasketItemsDto>().ReverseMap();
+    }
+}
