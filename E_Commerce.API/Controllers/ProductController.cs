@@ -2,6 +2,7 @@
 using E_Commerce.Application.Common;
 using E_Commerce.Application.Contract;
 using E_Commerce.Application.Dtos.Product;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 namespace E_Commerce.API.Controllers;
 
@@ -20,6 +21,7 @@ public class ProductController : ApiBaseController
         var result = await _productServices.GetAllProductAsync(queryParam);
         return ToActionResult(result);
     }
+    [Authorize]
     [HttpGet("{id}")]
     public async Task<ActionResult<ProductDto>> GetBroductById(int id)
     {

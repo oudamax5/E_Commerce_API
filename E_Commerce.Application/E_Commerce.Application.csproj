@@ -12,7 +12,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\E_Commerce.Domain\E_Commerce.Domain.csproj" />
-    <ProjectReference Include="..\E_Commerce.Infrastructure\E_Commerce.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

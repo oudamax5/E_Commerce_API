@@ -36,5 +36,6 @@ public class Result<TValue> : Result
     public static Result<TValue> OK(TValue value) => new(value);
     public static Result<TValue> Fail(Error error) => new(error);
     public static Result<TValue> Fail(IReadOnlyList<Error> errors) => new(errors);
+    public static implicit operator Result<TValue>(TValue value)=> OK(value);
 }
     

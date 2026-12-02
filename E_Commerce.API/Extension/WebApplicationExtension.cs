@@ -8,7 +8,9 @@ public static class WebApplicationExtension
     {
         var Scope = app.Services.CreateScope();
         var DataSeeder = Scope.ServiceProvider.GetRequiredKeyedService<IDataSeeder>("Catalog");
+        var IdentitySeeder = Scope.ServiceProvider.GetRequiredKeyedService<IDataSeeder>("Identity");
         await DataSeeder.SeedDataAsync();
+        await IdentitySeeder.SeedDataAsync();
         return app;
     }
 }
