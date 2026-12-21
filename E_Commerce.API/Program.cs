@@ -1,4 +1,5 @@
 using E_Commerce.API.Extension;
+using E_Commerce.Application.Common;
 using E_Commerce.Application.Extension;
 using E_Commerce.Infrastructure.Data.Extension;
 using E_Commerce.Infrastructure.Identity.Services;
@@ -19,6 +20,7 @@ namespace E_Commerce.API
             // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.Configure<UrlSetting>(builder.Configuration.GetSection("UrlSetting"));
             builder.Services.Configure<JwtSetting>(builder.Configuration.GetSection("Jwt"));
+            builder.Services.Configure<PaymentGetwaySetting>(builder.Configuration.GetSection("Stripe"));
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
             builder.Services.RegisterInfrastructure(builder.Configuration);

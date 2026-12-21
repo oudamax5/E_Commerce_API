@@ -14,6 +14,8 @@ public static class ApplicationServicesRegistretion
         services.AddScoped<IBasketServices, BasketServices>();
         services.AddScoped<IAuthenticationServices, AuthenticationServices>();
         services.AddSingleton<ICasheServices, CasheServices>();
+        services.AddScoped<IOrderServices, OrderServices>();
+        services.AddScoped<IPaymentService, PaymentService>();
         return services;
     }
 }

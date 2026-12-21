@@ -7,6 +7,7 @@ using E_Commerce.Infrastructure.DataSeeding;
 using E_Commerce.Infrastructure.Identity.Data;
 using E_Commerce.Infrastructure.Identity.Entities;
 using E_Commerce.Infrastructure.Identity.Services;
+using E_Commerce.Infrastructure.Payment;
 using E_Commerce.Infrastructure.Repositories;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
@@ -72,6 +73,7 @@ public static class InfrastructureRegisteration
 
             };
         });
+        services.AddSingleton<IPaymentGetway, StripePaymentGetway>();
         return services;
     }
 }
