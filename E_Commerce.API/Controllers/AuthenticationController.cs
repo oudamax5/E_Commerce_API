@@ -31,14 +31,14 @@ namespace E_Commerce.API.Controllers;
         return ToActionResult(await authenticationServices.CheckEmailExistAsync(email));
     }
     [Authorize]
-    [HttpGet("currrentUser")]
-    public async Task<ActionResult<UserDto>> GetCurrrentUser()
+    [HttpGet("currentUser")]
+    public async Task<ActionResult<UserDto>> GetCurrentUser()
     {
-        return ToActionResult(await authenticationServices.GetCurrrentUserAsync(GetEmailFromToken()));
+        return ToActionResult(await authenticationServices.GetCurrentUserAsync(GetEmailFromToken()));
     }
     [Authorize]
     [HttpGet("Address")]
-    public async Task<ActionResult<AddressDto>> GetCurrrentUserAddress()
+    public async Task<ActionResult<AddressDto>> GetCurrentUserAddress()
     {
         return ToActionResult(await authenticationServices.GetUserAddressAsync(GetEmailFromToken()));
     }

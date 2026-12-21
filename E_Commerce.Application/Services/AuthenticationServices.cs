@@ -66,7 +66,7 @@ public class AuthenticationServices : IAuthenticationServices
         return await identityServices.EmailExistAsync(email);
     }
 
-    public async Task<Result<UserDto>> GetCurrrentUserAsync(string email)
+    public async Task<Result<UserDto>> GetCurrentUserAsync(string email)
     {
         var UserResult = await identityServices.FindEmailAsync(email);
         var user = UserResult.data;
